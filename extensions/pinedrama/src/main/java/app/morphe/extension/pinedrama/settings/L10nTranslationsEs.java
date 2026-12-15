@@ -15,7 +15,7 @@ final class L10nTranslationsEs {
     }
 
     static Map<String, String> build() {
-        Map<String, String> table = new HashMap<>(3826);
+        Map<String, String> table = new HashMap<>(3830);
         fill0(table);
         fill1(table);
         fill2(table);
@@ -2328,6 +2328,8 @@ final class L10nTranslationsEs {
                 "Reproduciendo a %1$sx");
         table.put("Playlist posts",
                 "Publicaciones de listas de reproducción");
+        table.put("Plays a drama's original voices with Vietnamese subtitles, when PineDrama sends both. Set PineDrama's app language to Vietnamese first. A drama without a separate Vietnamese subtitle keeps its dub.",
+                "Reproduce las voces originales de un drama con subtítulos en vietnamita, cuando PineDrama envía ambos. Primero pon el idioma de PineDrama en vietnamita. Un drama sin un subtítulo vietnamita aparte conserva su doblaje.");
         table.put("Plays videos that PineDrama covers with a content warning without asking you to tap through first.",
                 "Reproduce los videos que PineDrama cubre con un aviso de contenido sin pedirte que toques para continuar.");
         table.put("Popular",
@@ -2384,11 +2386,11 @@ final class L10nTranslationsEs {
                 "Prueba");
         table.put("Protect external pages in PineDrama's browser",
                 "Proteger páginas externas en el navegador de PineDrama");
-        table.put("Proxy %1$s is down. Turn it off if PineDrama won't load.",
-                "Proxy %1$s caído. Si PineDrama no carga, apágalo.");
     }
 
     private static void fill19(Map<String, String> table) {
+        table.put("Proxy %1$s is down. Turn it off if PineDrama won't load.",
+                "Proxy %1$s caído. Si PineDrama no carga, apágalo.");
         table.put("Proxy host",
                 "Host del proxy");
         table.put("Proxy password",
@@ -2507,11 +2509,11 @@ final class L10nTranslationsEs {
                 "Republicar con un comentario");
         table.put("Required",
                 "Obligatorio");
-        table.put("Researched",
-                "Investigado");
     }
 
     private static void fill20(Map<String, String> table) {
+        table.put("Researched",
+                "Investigado");
         table.put("Researched values",
                 "Valores investigados");
         table.put("Reset",
@@ -2630,11 +2632,11 @@ final class L10nTranslationsEs {
                 "Guardar el contenido");
         table.put("Save only on Wi-Fi",
                 "Guardar solo con Wi-Fi");
-        table.put("Save photo posts as a video",
-                "Guardar publicaciones de fotos como vídeo");
     }
 
     private static void fill21(Map<String, String> table) {
+        table.put("Save photo posts as a video",
+                "Guardar publicaciones de fotos como vídeo");
         table.put("Save photos",
                 "Guardar fotos");
         table.put("Save photos or a video?",
@@ -2753,11 +2755,11 @@ final class L10nTranslationsEs {
                 "Guardando la portada");
         table.put("Saving the frame",
                 "Guardando el fotograma");
-        table.put("Saving the live photo's clip",
-                "Guardando el clip de la foto en vivo");
     }
 
     private static void fill22(Map<String, String> table) {
+        table.put("Saving the live photo's clip",
+                "Guardando el clip de la foto en vivo");
         table.put("Saving the profile picture",
                 "Guardando la foto de perfil");
         table.put("Saving the recording",
@@ -2876,11 +2878,11 @@ final class L10nTranslationsEs {
                 "Separa las palabras o frases con comas. Se ocultan los videos cuya descripción coincide. Las mayúsculas no importan. Escribe \"a\" & \"b\" para exigir ambas frases, o \"a\" !& \"b\" para exigir la primera sin la segunda.");
         table.put("Separate words with commas, like music, chat. A LIVE is hidden when its category, topic tags or game name contains one. Capital letters don't matter.",
                 "Separa las palabras con comas, como music, chat. Un LIVE se oculta cuando su categoría, sus etiquetas de tema o el nombre del juego contienen una. Las mayúsculas no importan.");
-        table.put("Separate words with commas, like saxophone, to match against sound names. Capital letters don't matter.",
-                "Separa con comas las palabras que se compararán con los nombres de sonido, como saxophone. Las mayúsculas no importan.");
     }
 
     private static void fill23(Map<String, String> table) {
+        table.put("Separate words with commas, like saxophone, to match against sound names. Capital letters don't matter.",
+                "Separa con comas las palabras que se compararán con los nombres de sonido, como saxophone. Las mayúsculas no importan.");
         table.put("Series posts",
                 "Publicaciones de Series");
         table.put("Set a sleep timer that closes PineDrama",
@@ -2999,11 +3001,11 @@ final class L10nTranslationsEs {
                 "Mostrar la duración en la cuadrícula del perfil");
         table.put("Show what is left of the budget",
                 "Mostrar lo que queda del límite");
-        table.put("Show when a video was posted down to the second, with your time zone, in place of PineDrama's short date by the creator's name.",
-                "Mostrar cuándo se publicó un vídeo, al segundo y con tu zona horaria, en lugar de la fecha corta de PineDrama junto al nombre del creador.");
     }
 
     private static void fill24(Map<String, String> table) {
+        table.put("Show when a video was posted down to the second, with your time zone, in place of PineDrama's short date by the creator's name.",
+                "Mostrar cuándo se publicó un vídeo, al segundo y con tu zona horaria, en lugar de la fecha corta de PineDrama junto al nombre del creador.");
         table.put("Show when the camera or microphone is in use",
                 "Mostrar cuando la cámara o el micrófono estén en uso");
         table.put("Show where commenters are from",
@@ -3122,11 +3124,11 @@ final class L10nTranslationsEs {
                 "Sticker");
         table.put("Sticker added to Saved",
                 "Sticker añadido a tus guardados");
-        table.put("Sticker destination",
-                "Destino de los stickers");
     }
 
     private static void fill25(Map<String, String> table) {
+        table.put("Sticker destination",
+                "Destino de los stickers");
         table.put("Sticker saved to %1$s",
                 "Sticker guardado en %1$s");
         table.put("Sticker search and the rest of PineDrama still see the SIM above, while the feed asks for videos with your phone's own SIM country and carrier. Your IP address and account history still count.",
@@ -3245,11 +3247,11 @@ final class L10nTranslationsEs {
                 "Publicaciones solo para suscriptores");
         table.put("Subtitle priority",
                 "Prioridad de subtítulos");
-        table.put("Subtitles",
-                "Subtítulos");
     }
 
     private static void fill26(Map<String, String> table) {
+        table.put("Subtitles",
+                "Subtítulos");
         table.put("Support",
                 "Soporte");
         table.put("Swap the website in shared links",
@@ -3368,11 +3370,11 @@ final class L10nTranslationsEs {
                 "Esa copia de seguridad de ajustes tiene más reglas del Feature Gate Lab de las que el Lab acepta. No se ha cambiado nada.");
         table.put("That settings backup is damaged or only partly downloaded. Nothing was altered.",
                 "Esa copia de seguridad está dañada o solo se descargó en parte. No se ha cambiado nada.");
-        table.put("That settings backup is incomplete, so it may have been cut short. Nothing was altered.",
-                "Esa copia de seguridad está incompleta, así que puede haberse cortado. No se ha cambiado nada.");
     }
 
     private static void fill27(Map<String, String> table) {
+        table.put("That settings backup is incomplete, so it may have been cut short. Nothing was altered.",
+                "Esa copia de seguridad está incompleta, así que puede haberse cortado. No se ha cambiado nada.");
         table.put("That settings change didn't go through. Nothing was altered.",
                 "Ese cambio de ajustes no llegó a aplicarse. No se ha cambiado nada.");
         table.put("That sticker is in a format HushPine can't read",
@@ -3491,11 +3493,11 @@ final class L10nTranslationsEs {
                 "No se abrieron las opciones del video. Reintenta.");
         table.put("The saved-video choice is still open",
                 "Las opciones del video guardado siguen abiertas");
-        table.put("The screen recording did not finish. Its files can be exported but may not play.",
-                "La grabación de pantalla no terminó. Sus archivos se pueden exportar, pero es posible que no se reproduzcan.");
     }
 
     private static void fill28(Map<String, String> table) {
+        table.put("The screen recording did not finish. Its files can be exported but may not play.",
+                "La grabación de pantalla no terminó. Sus archivos se pueden exportar, pero es posible que no se reproduzcan.");
         table.put("The server asked us to wait. Try again later.",
                 "El servidor nos pidió que esperáramos. Inténtalo más tarde.");
         table.put("The setting couldn't finish updating. Its saved value is shown.",
@@ -3614,11 +3616,11 @@ final class L10nTranslationsEs {
                 "Hoy está como estaba");
         table.put("Today started over. Tap again to put the counts back.",
                 "Hoy ha empezado de nuevo. Toca otra vez para recuperar las cuentas.");
-        table.put("Today starts again",
-                "Hoy empieza otra vez");
     }
 
     private static void fill29(Map<String, String> table) {
+        table.put("Today starts again",
+                "Hoy empieza otra vez");
         table.put("Today's budget is locked. The day starts over at %1$s.",
                 "El presupuesto de hoy está bloqueado. El día empieza de nuevo a las %1$s.");
         table.put("Today's budget is locked. The feed opens again at %1$s. Messages, profiles and search still work.",
@@ -3737,11 +3739,11 @@ final class L10nTranslationsEs {
                 "Resolución desconocida");
         table.put("Unpersonalized feed videos",
                 "Vídeos del feed no personalizados");
-        table.put("Up to %1$d speeds from %2$s to %3$s, separated by commas. Example: 0.5, 1, 1.5, 2, 2.5, 3. Leave empty for PineDrama's list. Restart PineDrama to apply this.",
-                "Hasta %1$d velocidades de %2$s a %3$s, separadas por comas. Por ejemplo: 0.5, 1, 1.5, 2, 2.5, 3. Déjalo vacío para la lista de PineDrama. Reinicia PineDrama para que se aplique.");
     }
 
     private static void fill30(Map<String, String> table) {
+        table.put("Up to %1$d speeds from %2$s to %3$s, separated by commas. Example: 0.5, 1, 1.5, 2, 2.5, 3. Leave empty for PineDrama's list. Restart PineDrama to apply this.",
+                "Hasta %1$d velocidades de %2$s a %3$s, separadas por comas. Por ejemplo: 0.5, 1, 1.5, 2, 2.5, 3. Déjalo vacío para la lista de PineDrama. Reinicia PineDrama para que se aplique.");
         table.put("Use PineDrama's own hold, pull down and release gesture to keep playing at the hold speed, 2x unless Playback sets another.",
                 "Usar el gesto propio de PineDrama de mantener, deslizar hacia abajo y soltar para seguir a la velocidad de mantener pulsado, que es 2x salvo que elijas otra en Reproducción.");
         table.put("Use Save report for this large report",
@@ -3818,6 +3820,8 @@ final class L10nTranslationsEs {
                 "Los vídeos no se pueden guardar en la carpeta de ese archivo, así que se mantuvo tu carpeta de vídeos");
         table.put("Videos in search results show their cover and play when you open them. The feed and the videos you open play as usual.",
                 "Los videos de los resultados de búsqueda muestran su portada y se reproducen cuando los abres. El feed y los videos que abres se reproducen como siempre.");
+        table.put("Vietnamese Original Audio",
+                "Audio original con subtítulos en vietnamita");
         table.put("Views range",
                 "Rango de visualizaciones");
         table.put("Visual search",
@@ -3858,13 +3862,13 @@ final class L10nTranslationsEs {
                 "Cuando Copiar enlace da un enlace corto de vt.tiktok.com o vm.tiktok.com, HushPine lo abre una vez en segundo plano para encontrar el enlace completo del video y copia ese. PineDrama ve esa visita, y se conecta directamente aunque haya un proxy activo. Los enlaces que envías a otra app salen tal cual.");
         table.put("When PineDrama is in dark mode, the list of collections you get by holding the Favorites button is dark too instead of white.",
                 "Cuando PineDrama está en modo oscuro, la lista de colecciones que aparece al mantener pulsado el botón de Favoritos también es oscura en lugar de blanca.");
+    }
+
+    private static void fill31(Map<String, String> table) {
         table.put("When PineDrama requests this key, return the selected value below",
                 "Cuando PineDrama pida esta clave, devolver el valor elegido abajo");
         table.put("When PineDrama starts and decides the phone's language changed, it forgets the language you picked in its settings and follows the phone. With this on, your pick stays. Counts from PineDrama's next start.",
                 "Cuando PineDrama se inicia y decide que el idioma del teléfono cambió, descarta el idioma que elegiste en sus ajustes y sigue al teléfono. Con esto activado, tu elección se mantiene. Cuenta desde el próximo inicio de PineDrama.");
-    }
-
-    private static void fill31(Map<String, String> table) {
         table.put("When a video ends in full screen, stay on it instead of moving to the next one. Swiping still moves on.",
                 "Cuando un vídeo termina a pantalla completa, se queda en él en lugar de pasar al siguiente. Deslizar sigue avanzando.");
         table.put("When a video ends while PineDrama plays in the background, it starts over instead of waiting for you to press Play in the notification. A call or another app's sound still pauses it.",

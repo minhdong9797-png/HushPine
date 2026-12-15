@@ -15,7 +15,7 @@ final class L10nTranslationsZh_Hans {
     }
 
     static Map<String, String> build() {
-        Map<String, String> table = new HashMap<>(3826);
+        Map<String, String> table = new HashMap<>(3830);
         fill0(table);
         fill1(table);
         fill2(table);
@@ -2328,6 +2328,8 @@ final class L10nTranslationsZh_Hans {
                 "在 %1$sx 进行比赛");
         table.put("Playlist posts",
                 "播放列表帖子");
+        table.put("Plays a drama's original voices with Vietnamese subtitles, when PineDrama sends both. Set PineDrama's app language to Vietnamese first. A drama without a separate Vietnamese subtitle keeps its dub.",
+                "PineDrama 同时提供两者时,播放短剧原声并显示越南语字幕.请先把 PineDrama 的应用语言设为越南语.没有单独越南语字幕的短剧会保留配音.");
         table.put("Plays videos that PineDrama covers with a content warning without asking you to tap through first.",
                 "播放 PineDrama 包含内容警告的视频，而不要求你先点按.");
         table.put("Popular",
@@ -2384,11 +2386,11 @@ final class L10nTranslationsZh_Hans {
                 "证明");
         table.put("Protect external pages in PineDrama's browser",
                 "保护 PineDrama 浏览器中的外部页面");
-        table.put("Proxy %1$s is down. Turn it off if PineDrama won't load.",
-                "代理 %1$s 无法连接。无法加载时请关闭代理.");
     }
 
     private static void fill19(Map<String, String> table) {
+        table.put("Proxy %1$s is down. Turn it off if PineDrama won't load.",
+                "代理 %1$s 无法连接。无法加载时请关闭代理.");
         table.put("Proxy host",
                 "代理主机");
         table.put("Proxy password",
@@ -2507,11 +2509,11 @@ final class L10nTranslationsZh_Hans {
                 "重新发布并发表评论");
         table.put("Required",
                 "必填");
-        table.put("Researched",
-                "研究过");
     }
 
     private static void fill20(Map<String, String> table) {
+        table.put("Researched",
+                "研究过");
         table.put("Researched values",
                 "研究值");
         table.put("Reset",
@@ -2630,11 +2632,11 @@ final class L10nTranslationsZh_Hans {
                 "保存媒体");
         table.put("Save only on Wi-Fi",
                 "仅在 Wi-Fi 下保存");
-        table.put("Save photo posts as a video",
-                "将照片帖子保存为视频");
     }
 
     private static void fill21(Map<String, String> table) {
+        table.put("Save photo posts as a video",
+                "将照片帖子保存为视频");
         table.put("Save photos",
                 "保存照片");
         table.put("Save photos or a video?",
@@ -2753,11 +2755,11 @@ final class L10nTranslationsZh_Hans {
                 "保存封面");
         table.put("Saving the frame",
                 "保存框架");
-        table.put("Saving the live photo's clip",
-                "保存实时照片的剪辑");
     }
 
     private static void fill22(Map<String, String> table) {
+        table.put("Saving the live photo's clip",
+                "保存实时照片的剪辑");
         table.put("Saving the profile picture",
                 "保存个人资料图片");
         table.put("Saving the recording",
@@ -2876,11 +2878,11 @@ final class L10nTranslationsZh_Hans {
                 "用逗号分隔单词或短语。隐藏标题匹配的视频。大写字母并不重要。写“a”和“b”表示需要两个短语，或者写“a”!&“b”表示需要第一个短语而不需要第二个短语.");
         table.put("Separate words with commas, like music, chat. A LIVE is hidden when its category, topic tags or game name contains one. Capital letters don't matter.",
                 "用逗号分隔单词，例如音乐、聊天。当类别、主题标签或游戏名称包含 LIVE 时，该 LIVE 将被隐藏。大写字母并不重要.");
-        table.put("Separate words with commas, like saxophone, to match against sound names. Capital letters don't matter.",
-                "用逗号分隔单词（如萨克斯管），以与声音名称匹配。大写字母并不重要.");
     }
 
     private static void fill23(Map<String, String> table) {
+        table.put("Separate words with commas, like saxophone, to match against sound names. Capital letters don't matter.",
+                "用逗号分隔单词（如萨克斯管），以与声音名称匹配。大写字母并不重要.");
         table.put("Series posts",
                 "系列帖子");
         table.put("Set a sleep timer that closes PineDrama",
@@ -2999,11 +3001,11 @@ final class L10nTranslationsZh_Hans {
                 "在个人资料网格上显示视频时长");
         table.put("Show what is left of the budget",
                 "显示预算的剩余金额");
-        table.put("Show when a video was posted down to the second, with your time zone, in place of PineDrama's short date by the creator's name.",
-                "显示视频发布时间，精确到秒，并用你的时区代替 PineDrama 的短日期，并用创建者的姓名表示.");
     }
 
     private static void fill24(Map<String, String> table) {
+        table.put("Show when a video was posted down to the second, with your time zone, in place of PineDrama's short date by the creator's name.",
+                "显示视频发布时间，精确到秒，并用你的时区代替 PineDrama 的短日期，并用创建者的姓名表示.");
         table.put("Show when the camera or microphone is in use",
                 "显示何时使用摄像头或麦克风");
         table.put("Show where commenters are from",
@@ -3122,11 +3124,11 @@ final class L10nTranslationsZh_Hans {
                 "贴纸");
         table.put("Sticker added to Saved",
                 "贴纸已保存");
-        table.put("Sticker destination",
-                "贴纸目的地");
     }
 
     private static void fill25(Map<String, String> table) {
+        table.put("Sticker destination",
+                "贴纸目的地");
         table.put("Sticker saved to %1$s",
                 "贴纸已保存至 %1$s");
         table.put("Sticker search and the rest of PineDrama still see the SIM above, while the feed asks for videos with your phone's own SIM country and carrier. Your IP address and account history still count.",
@@ -3245,11 +3247,11 @@ final class L10nTranslationsZh_Hans {
                 "仅限订阅者的帖子");
         table.put("Subtitle priority",
                 "字幕优先顺序");
-        table.put("Subtitles",
-                "字幕");
     }
 
     private static void fill26(Map<String, String> table) {
+        table.put("Subtitles",
+                "字幕");
         table.put("Support",
                 "支持");
         table.put("Swap the website in shared links",
@@ -3368,11 +3370,11 @@ final class L10nTranslationsZh_Hans {
                 "该设置备份保存的功能门实验室规则多于实验室所占用的规则。一切都没有改变.");
         table.put("That settings backup is damaged or only partly downloaded. Nothing was altered.",
                 "该设置备份已损坏或仅下载了部分。一切都没有改变.");
-        table.put("That settings backup is incomplete, so it may have been cut short. Nothing was altered.",
-                "该设置备份不完整，因此可能已被缩短。一切都没有改变.");
     }
 
     private static void fill27(Map<String, String> table) {
+        table.put("That settings backup is incomplete, so it may have been cut short. Nothing was altered.",
+                "该设置备份不完整，因此可能已被缩短。一切都没有改变.");
         table.put("That settings change didn't go through. Nothing was altered.",
                 "该设置更改没有完成。一切都没有改变.");
         table.put("That sticker is in a format HushPine can't read",
@@ -3491,11 +3493,11 @@ final class L10nTranslationsZh_Hans {
                 "无法打开已保存的视频选项。再试一次.");
         table.put("The saved-video choice is still open",
                 "保存视频的选择仍然开放");
-        table.put("The screen recording did not finish. Its files can be exported but may not play.",
-                "屏幕录制未完成。文件可以导出，但可能无法播放.");
     }
 
     private static void fill28(Map<String, String> table) {
+        table.put("The screen recording did not finish. Its files can be exported but may not play.",
+                "屏幕录制未完成。文件可以导出，但可能无法播放.");
         table.put("The server asked us to wait. Try again later.",
                 "服务员要求我们稍等。稍后再试.");
         table.put("The setting couldn't finish updating. Its saved value is shown.",
@@ -3614,11 +3616,11 @@ final class L10nTranslationsZh_Hans {
                 "今天又回到原来的位置了");
         table.put("Today started over. Tap again to put the counts back.",
                 "今天又重新开始了。再次点击可恢复计数.");
-        table.put("Today starts again",
-                "今天又开始了");
     }
 
     private static void fill29(Map<String, String> table) {
+        table.put("Today starts again",
+                "今天又开始了");
         table.put("Today's budget is locked. The day starts over at %1$s.",
                 "今天的预算已锁定。这一天从 %1$s 开始.");
         table.put("Today's budget is locked. The feed opens again at %1$s. Messages, profiles and search still work.",
@@ -3737,11 +3739,11 @@ final class L10nTranslationsZh_Hans {
                 "未知分辨率");
         table.put("Unpersonalized feed videos",
                 "非个性化的信息流视频");
-        table.put("Up to %1$d speeds from %2$s to %3$s, separated by commas. Example: 0.5, 1, 1.5, 2, 2.5, 3. Leave empty for PineDrama's list. Restart PineDrama to apply this.",
-                "从 %2$s 到 %3$s 最多 %1$d 速度，以逗号分隔。示例：0.5、1、1.5、2、2.5、3。PineDrama 的列表留空。重新启动 PineDrama 以应用此操作.");
     }
 
     private static void fill30(Map<String, String> table) {
+        table.put("Up to %1$d speeds from %2$s to %3$s, separated by commas. Example: 0.5, 1, 1.5, 2, 2.5, 3. Leave empty for PineDrama's list. Restart PineDrama to apply this.",
+                "从 %2$s 到 %3$s 最多 %1$d 速度，以逗号分隔。示例：0.5、1、1.5、2、2.5、3。PineDrama 的列表留空。重新启动 PineDrama 以应用此操作.");
         table.put("Use PineDrama's own hold, pull down and release gesture to keep playing at the hold speed, 2x unless Playback sets another.",
                 "使用 PineDrama 自己的按住、下拉和释放手势继续以按住速度 2 倍播放，除非播放设置另一个速度.");
         table.put("Use Save report for this large report",
@@ -3818,6 +3820,8 @@ final class L10nTranslationsZh_Hans {
                 "视频无法保存到该文件中的文件夹中，因此你的视频文件夹被保留");
         table.put("Videos in search results show their cover and play when you open them. The feed and the videos you open play as usual.",
                 "搜索结果中的视频会显示其封面并在你打开时播放。你打开的信息流和视频照常播放.");
+        table.put("Vietnamese Original Audio",
+                "原声配越南语字幕");
         table.put("Views range",
                 "观看范围");
         table.put("Visual search",
@@ -3858,13 +3862,13 @@ final class L10nTranslationsZh_Hans {
                 "当“复制链接”提供简短的 vt.tiktok.com 或 vm.tiktok.com 链接时，HushPine 在后台打开一次以找到完整的视频链接并复制该链接。 PineDrama 看到该访问，即使代理打开，它也会直接连接。你发送到另一个应用程序的链接将按原样消失.");
         table.put("When PineDrama is in dark mode, the list of collections you get by holding the Favorites button is dark too instead of white.",
                 "当 PineDrama 处于深色模式时，你通过按住“收藏夹”按钮获得的收藏列表也是深色的，而不是白色的.");
+    }
+
+    private static void fill31(Map<String, String> table) {
         table.put("When PineDrama requests this key, return the selected value below",
                 "当PineDrama请求该键时，返回下面选择的值");
         table.put("When PineDrama starts and decides the phone's language changed, it forgets the language you picked in its settings and follows the phone. With this on, your pick stays. Counts from PineDrama's next start.",
                 "当 PineDrama 启动并确定手机的语言已更改时，它会忘记你在设置中选择的语言并跟随手机。启用此功能后，你的选择就会保留。从 PineDrama 的下一次开始算起.");
-    }
-
-    private static void fill31(Map<String, String> table) {
         table.put("When a video ends in full screen, stay on it instead of moving to the next one. Swiping still moves on.",
                 "当视频以全屏方式结束时，请继续观看该视频，而不是转到下一个视频。滑动仍然继续.");
         table.put("When a video ends while PineDrama plays in the background, it starts over instead of waiting for you to press Play in the notification. A call or another app's sound still pauses it.",

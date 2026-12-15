@@ -67,6 +67,8 @@ public final class OriginalSound {
      */
     public static Object audio(Object aweme, Object stock) {
         if (aweme == null || !Settings.FORCE_ORIGINAL_DUB.get() || !Settings.ORIGINAL_SOUND_TRACK.get()) return stock;
+        // That video plays the original file itself, so a second copy would only cost data.
+        if (VietnameseOriginalAudio.swaps(aweme)) return stock;
         HookStatus.bound(TrackPreference.FAMILY, "original sound");
         Object video = Reflect.invoke(aweme, "getVideo");
         if (video == null) return stock;

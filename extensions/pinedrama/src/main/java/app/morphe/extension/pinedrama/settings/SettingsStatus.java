@@ -73,6 +73,7 @@ public class SettingsStatus {
     public static boolean cleanFullScreenEnabled = false;
     public static boolean landscapeEpisodesEnabled = false;
     public static boolean subtitleDubPreferenceEnabled = false;
+    public static boolean vietnameseOriginalAudioEnabled = false;
     public static boolean keepListPositionEnabled = false;
     public static boolean listToolsEnabled = false;
     public static boolean keepPulledSoundsEnabled = false;
@@ -354,6 +355,10 @@ public class SettingsStatus {
 
     public static void enableLandscapeEpisodes() {
         landscapeEpisodesEnabled = true;
+    }
+
+    public static void enableVietnameseOriginalAudio() {
+        vietnameseOriginalAudioEnabled = true;
     }
 
     public static void enableSubtitleDubPreference() {

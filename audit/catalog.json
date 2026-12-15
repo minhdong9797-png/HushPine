@@ -10195,6 +10195,44 @@
   "notes": "Issue #15. The behavior needs a drama in clear display and the full screen viewer near a video's end, which the runner cannot reach. Manual check: switch on, turn on clear display on a drama, expect no bottom bar and no status or navigation bar, tap the video and expect the bar for about three seconds. Then open full screen, expect no title over a new episode and no \"Up next\" countdown in the last five seconds."
  },
  {
+  "name": "Vietnamese Original Audio",
+  "category": "Playback",
+  "default": true,
+  "kind": "runtime",
+  "source": [
+   "patches/src/main/kotlin/app/morphe/patches/pinedrama/interaction/captions/VietnameseOriginalAudioPatch.kt",
+   "extensions/pinedrama/src/main/java/app/morphe/extension/pinedrama/captions/VietnameseOriginalAudio.java"
+  ],
+  "settings": [
+   {
+    "key": "vietnamese_original_audio",
+    "default": false,
+    "type": "bool",
+    "row": "Vietnamese Original Audio"
+   }
+  ],
+  "surface": "feed",
+  "checks": [
+   {
+    "id": "patch-applied",
+    "what": "SettingsStatus.vietnameseOriginalAudioEnabled is true, so the patch is in this APK and the extension loaded it.",
+    "steps": [
+     {
+      "probe": "fields",
+      "extras": {
+       "class": "app.morphe.extension.pinedrama.settings.SettingsStatus",
+       "names": "vietnameseOriginalAudioEnabled"
+      },
+      "expect": "\\bvietnameseOriginalAudioEnabled=true\\b",
+      "waitMs": 1500
+     }
+    ],
+    "auto": true
+   }
+  ],
+  "notes": "Issue #8. Not yet seen on a device. Manual check: PineDrama in Vietnamese, switch on, restart, play a drama that had the Vietnamese dub. Expect the original voices, PineDrama's caption overlay in Vietnamese and no second stream. The debug log's Vietnamese original audio line names the file played or why the copy stayed."
+ },
+ {
   "name": "Stop on-device AI profiling",
   "category": "Privacy",
   "default": true,

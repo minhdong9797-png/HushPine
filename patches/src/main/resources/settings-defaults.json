@@ -504,6 +504,9 @@
       "system_font",
       "system_emoji",
       "imported_font"
+    ],
+    "Vietnamese Original Audio": [
+      "vietnamese_original_audio"
     ]
   },
   "settings": {
@@ -2416,6 +2419,12 @@
     "video_length_on_grid": {
       "field": "VIDEO_LENGTH_ON_GRID",
       "key": "video_length_on_grid",
+      "type": "boolean",
+      "default": false
+    },
+    "vietnamese_original_audio": {
+      "field": "VIETNAMESE_ORIGINAL_AUDIO",
+      "key": "vietnamese_original_audio",
       "type": "boolean",
       "default": false
     },

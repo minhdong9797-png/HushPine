@@ -7505,6 +7505,57 @@
           "values": null
         }
       ]
+    },
+    {
+      "name": "Vietnamese Original Audio",
+      "description": "With PineDrama in Vietnamese, plays a drama's original voices with Vietnamese subtitles when PineDrama's server sends both, instead of the copy with the Vietnamese dub. Starts off. Turn it on in HushPine settings > Playback.",
+      "category": "Playback",
+      "use": true,
+      "dependencies": [
+        "BytecodePatch",
+        "RawResourcePatch",
+        "Settings",
+        "Subtitle and dub preference"
+      ],
+      "compatiblePackages": {
+        "com.ss.android.ttmd.video": [
+          "48.2.3"
+        ]
+      },
+      "compatibility": [
+        {
+          "name": "PineDrama",
+          "packageName": "com.ss.android.ttmd.video",
+          "description": null,
+          "appIconColor": 16657493,
+          "signatures": [
+            "e97ca0c8835c5a9e4f7702a0382b103ede9c5d51e5194c8db54f4c8833f54e18"
+          ],
+          "targets": [
+            {
+              "version": "48.2.3",
+              "experimental": false,
+              "versionCodes": {
+                "ARM64_V8A": 2024802030,
+                "ARMEABI_V7A": 2024802030,
+                "X86": 2024802030,
+                "X86_64": 2024802030
+              }
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "vietnamese_original_audio",
+          "title": "Default: vietnamese original audio",
+          "description": null,
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": false,
+          "values": null
+        }
+      ]
     }
   ]
 }

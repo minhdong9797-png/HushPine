@@ -15,7 +15,7 @@ final class L10nTranslationsRu {
     }
 
     static Map<String, String> build() {
-        Map<String, String> table = new HashMap<>(4150);
+        Map<String, String> table = new HashMap<>(4154);
         fill0(table);
         fill1(table);
         fill2(table);
@@ -2571,6 +2571,8 @@ final class L10nTranslationsRu {
                 "Скорость %1$sx");
         table.put("Playlist posts",
                 "Публикации из плейлиста");
+        table.put("Plays a drama's original voices with Vietnamese subtitles, when PineDrama sends both. Set PineDrama's app language to Vietnamese first. A drama without a separate Vietnamese subtitle keeps its dub.",
+                "Воспроизводит оригинальные голоса дорамы с вьетнамскими субтитрами, когда PineDrama присылает и то и другое. Сначала выберите вьетнамский язык приложения PineDrama. Дорама без отдельных вьетнамских субтитров остаётся с озвучкой.");
         table.put("Plays videos that PineDrama covers with a content warning without asking you to tap through first.",
                 "Воспроизводит видео, которые PineDrama закрывает предупреждением о содержимом, не требуя сначала нажать, чтобы пропустить его.");
         table.put("Popular",
@@ -2633,11 +2635,11 @@ final class L10nTranslationsRu {
                 "Хост прокси");
         table.put("Proxy password",
                 "Пароль прокси");
-        table.put("Proxy port",
-                "Порт прокси");
     }
 
     private static void fill21(Map<String, String> table) {
+        table.put("Proxy port",
+                "Порт прокси");
         table.put("Proxy type",
                 "Тип прокси");
         table.put("Proxy user name",
@@ -2756,11 +2758,11 @@ final class L10nTranslationsRu {
                 "Исследованные значения");
         table.put("Reset",
                 "Сбросить");
-        table.put("Reset %1$d gates",
-                "Переключателей сброшено: %1$d");
     }
 
     private static void fill22(Map<String, String> table) {
+        table.put("Reset %1$d gates",
+                "Переключателей сброшено: %1$d");
         table.put("Reset %1$d gates|few",
                 "Переключателей сброшено: %1$d");
         table.put("Reset %1$d gates|many",
@@ -2879,11 +2881,11 @@ final class L10nTranslationsRu {
                 "Сохранять сведения в JSON");
         table.put("Save details beside the video",
                 "Сохранять детали рядом с видео");
-        table.put("Save every photo in the post at full size, not as the screen shows it. Each one is a JPEG unless Keep photos as PineDrama sent them is on.",
-                "Сохранять каждое фото публикации в полном размере, а не как оно показано на экране. Каждое сохраняется в JPEG, если не включено «Сохранять фото в формате PineDrama».");
     }
 
     private static void fill23(Map<String, String> table) {
+        table.put("Save every photo in the post at full size, not as the screen shows it. Each one is a JPEG unless Keep photos as PineDrama sent them is on.",
+                "Сохранять каждое фото публикации в полном размере, а не как оно показано на экране. Каждое сохраняется в JPEG, если не включено «Сохранять фото в формате PineDrama».");
         table.put("Save field values",
                 "Сохранить значения полей");
         table.put("Save full report",
@@ -3002,11 +3004,11 @@ final class L10nTranslationsRu {
                 "Сохраняет на этом телефоне последний отчёт о сбое PineDrama, чтобы его можно было включить в диагностический отчёт.");
         table.put("Saves at once",
                 "Сохранений одновременно");
-        table.put("Saves right now",
-                "Текущие сохранения");
     }
 
     private static void fill24(Map<String, String> table) {
+        table.put("Saves right now",
+                "Текущие сохранения");
         table.put("Saves the caption, creator, link and post date in a text file next to the video, or one file for a photo post's original photos. On Android 10 and later, they go in Download or Documents under the same folder name. Applies to saves made by HushPine.",
                 "Сохраняет описание, автора, ссылку и дату публикации в текстовом файле рядом с видео или в одном файле для оригинальных фото фотопоста. На Android 10 и новее они попадают в Download или Documents под тем же именем папки. Действует для сохранений, сделанных HushPine.");
         table.put("Saves the details file in JSON format instead of plain text. Useful if another tool will read it.",
@@ -3125,11 +3127,11 @@ final class L10nTranslationsRu {
                 "Выбрано");
         table.put("Send PineDrama through a proxy",
                 "Пускать PineDrama через прокси");
-        table.put("Send it now",
-                "Отправить сейчас");
     }
 
     private static void fill25(Map<String, String> table) {
+        table.put("Send it now",
+                "Отправить сейчас");
         table.put("Send links to another app",
                 "Отправлять ссылки в другое приложение");
         table.put("Sending feedback",
@@ -3248,11 +3250,11 @@ final class L10nTranslationsRu {
                 "Показывать только видео с таким количеством добавлений в избранное.");
         table.put("Show only videos with this many likes.",
                 "Показывать только видео с таким количеством лайков.");
-        table.put("Show only videos with this many shares.",
-                "Показывать только видео, которыми поделились столько раз.");
     }
 
     private static void fill26(Map<String, String> table) {
+        table.put("Show only videos with this many shares.",
+                "Показывать только видео, которыми поделились столько раз.");
         table.put("Show only videos with this many views.",
                 "Показывать только видео с таким количеством просмотров.");
         table.put("Show search in LIVE",
@@ -3371,11 +3373,11 @@ final class L10nTranslationsRu {
                 "Позиция в звуке");
         table.put("Sound saved to %1$s",
                 "Звук сохранён в %1$s");
-        table.put("Sound: %1$s",
-                "Звук: %1$s");
     }
 
     private static void fill27(Map<String, String> table) {
+        table.put("Sound: %1$s",
+                "Звук: %1$s");
         table.put("Source",
                 "Источник");
         table.put("Speed",
@@ -3494,11 +3496,11 @@ final class L10nTranslationsRu {
                 "Ожидание приложения для файлов остановлено. Оно ещё не сообщило, сохранена ли резервная копия.");
         table.put("Stopped waiting for the file app. It hasn't said yet whether the export was saved.",
                 "Ожидание приложения для файлов остановлено. Оно ещё не сообщило, сохранён ли экспорт.");
-        table.put("Stopped waiting for the file app. Nothing was changed.",
-                "Ожидание приложения для файлов остановлено. Ничего не изменено.");
     }
 
     private static void fill28(Map<String, String> table) {
+        table.put("Stopped waiting for the file app. Nothing was changed.",
+                "Ожидание приложения для файлов остановлено. Ничего не изменено.");
         table.put("Stopped waiting for the file app. Nothing was exported.",
                 "Ожидание приложения для файлов остановлено. Ничего не экспортировано.");
         table.put("Stopped waiting for the file app. Nothing was imported.",
@@ -3617,11 +3619,11 @@ final class L10nTranslationsRu {
                 "Этот файл не шрифт, который может использовать Android. Выберите файл .ttf или .otf.");
         table.put("That file isn't a loaded-values export, or it's larger than the Lab accepts",
                 "Этот файл не является экспортом загруженных значений или превышает размер, который принимает Lab");
-        table.put("That file isn't readable text, so it may have been damaged in transit. Nothing was altered.",
-                "Этот файл не является читаемым текстом и мог быть повреждён при передаче. Ничего не изменено.");
     }
 
     private static void fill29(Map<String, String> table) {
+        table.put("That file isn't readable text, so it may have been damaged in transit. Nothing was altered.",
+                "Этот файл не является читаемым текстом и мог быть повреждён при передаче. Ничего не изменено.");
         table.put("That file lists more than %1$s videos. Nothing was restored.",
                 "В файле больше %1$s видео. Ничего не восстановлено.");
         table.put("That file was saved by a newer HushPine. Update HushPine, then try again.",
@@ -3740,11 +3742,11 @@ final class L10nTranslationsRu {
                 "Лента постепенно тускнеет в последние 45 секунд перед блокировкой, чтобы она не наступала как резкая остановка. Нужны лимит времени и блокировка.");
         table.put("The feed stops when this video ends.",
                 "Лента останавливается, когда это видео заканчивается.");
-        table.put("The feed waits for one tap before it starts playing again when you come back to the app. Messages, profiles and search are still one tap away.",
-                "Лента ждёт одного нажатия, прежде чем снова начать воспроизведение, когда вы возвращаетесь в приложение. Сообщения, профили и поиск по-прежнему в одном нажатии от вас.");
     }
 
     private static void fill30(Map<String, String> table) {
+        table.put("The feed waits for one tap before it starts playing again when you come back to the app. Messages, profiles and search are still one tap away.",
+                "Лента ждёт одного нажатия, прежде чем снова начать воспроизведение, когда вы возвращаетесь в приложение. Сообщения, профили и поиск по-прежнему в одном нажатии от вас.");
         table.put("The file app still has the last file. Try again once it lets go, or restart PineDrama.",
                 "Приложение для файлов всё ещё держит последний файл. Повторите попытку, когда оно его отпустит, или перезапустите PineDrama.");
         table.put("The file hushpine-safe-mode couldn't be removed. Delete it from PineDrama's folder under Android/data to turn HushPine back on.",
@@ -3863,11 +3865,11 @@ final class L10nTranslationsRu {
                 "Эта строка начинает правило и не завершает его: %1$s. Запишите две фразы как \"a\" & \"b\", чтобы совпадали обе, или как \"a\" !& \"b\", чтобы совпадала первая без второй.");
         table.put("This list is too long to preview here. Saving still follows the usual limit.",
                 "Этот список слишком длинный для предпросмотра. При сохранении действует обычный лимит.");
-        table.put("This original sound isn't on YouTube Music",
-                "Этого оригинального звука нет в YouTube Music");
     }
 
     private static void fill31(Map<String, String> table) {
+        table.put("This original sound isn't on YouTube Music",
+                "Этого оригинального звука нет в YouTube Music");
         table.put("This page is already at its defaults",
                 "На этой странице уже значения по умолчанию");
         table.put("This phone has no file picker, so there's no way to choose a file here",
@@ -3986,11 +3988,11 @@ final class L10nTranslationsRu {
                 "Отключить свайп для ответа");
         table.put("Turn off the timer (PineDrama closes at %1$s)",
                 "Выключить таймер (PineDrama закроется в %1$s)");
-        table.put("Turn on %1$s first.",
-                "Сначала включите %1$s.");
     }
 
     private static void fill32(Map<String, String> table) {
+        table.put("Turn on %1$s first.",
+                "Сначала включите %1$s.");
         table.put("Turn on Keep a streak going first",
                 "Сначала включите «Поддерживать серию»");
         table.put("Turn on Thoughts",
@@ -4109,11 +4111,11 @@ final class L10nTranslationsRu {
                 "Значение: от %1$s до %2$s");
         table.put("Verified accounts",
                 "Верифицированные аккаунты");
-        table.put("Version %1$s",
-                "Версия %1$s");
     }
 
     private static void fill33(Map<String, String> table) {
+        table.put("Version %1$s",
+                "Версия %1$s");
         table.put("Version %1$s for PineDrama %2$s",
                 "Версия %1$s для PineDrama %2$s");
         table.put("Version, changes and licenses",
@@ -4148,6 +4150,8 @@ final class L10nTranslationsRu {
                 "Видео нельзя сохранить в папку из этого файла, поэтому ваша папка для видео осталась прежней");
         table.put("Videos in search results show their cover and play when you open them. The feed and the videos you open play as usual.",
                 "Видео в результатах поиска показывают обложку и запускаются, когда вы их открываете. Лента и открытые вами видео воспроизводятся как обычно.");
+        table.put("Vietnamese Original Audio",
+                "Оригинальный звук с вьетнамскими субтитрами");
         table.put("Views range",
                 "Диапазон просмотров");
         table.put("Visual search",
@@ -4230,13 +4234,13 @@ final class L10nTranslationsRu {
                 "Работает только с YTDLnis (com.deniscerri.ytdl). Выбирает аудио или видео, когда кнопка сохранения отправляет ему ссылку.");
         table.put("Works only with YTDLnis (com.deniscerri.ytdl). Starts the download in the background without showing its download card.",
                 "Работает только с YTDLnis (com.deniscerri.ytdl). Запускает загрузку в фоне, не показывая его карточку загрузки.");
+    }
+
+    private static void fill34(Map<String, String> table) {
         table.put("Write the username and caption on the video",
                 "Писать имя пользователя и описание на видео");
         table.put("Write the video's sound beside it, in the format picked under Sound format. Android 10 and later file audio separately, so it lands in Music under the same folder name as your videos.",
                 "Сохранять звук видео рядом с ним в формате, выбранном в «Формат звука». На Android 10 и новее аудио хранится отдельно и попадает в Music, в папку с тем же именем, что и ваши видео.");
-    }
-
-    private static void fill34(Map<String, String> table) {
         table.put("Writes the date before the time to the second the short way your language does, like 10/7/25.",
                 "Пишет дату перед временем до секунды так коротко, как принято в вашем языке, например 07.10.2025.");
         table.put("Writing",

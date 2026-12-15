@@ -1912,3 +1912,5 @@ Hide the share prompt after a like,点赞后隐藏分享提示
 Stop the bubble that asks you to share a video with friends after you like it.,停止要求你在喜欢视频后与朋友分享的气泡.
 Clean full screen,纯净全屏
 "In full screen, hides the countdown to the next video and the title over each new episode. In clear display, the bottom bar shows only after a tap on the video, and Android's status and navigation bars hide.",全屏时隐藏下一个视频的倒计时和每集开头的标题。在显示清晰模式下，底部栏只在点按视频后出现，Android 的状态栏和导航栏也会隐藏.
+Vietnamese Original Audio,原声配越南语字幕
+"Plays a drama's original voices with Vietnamese subtitles, when PineDrama sends both. Set PineDrama's app language to Vietnamese first. A drama without a separate Vietnamese subtitle keeps its dub.","PineDrama 同时提供两者时,播放短剧原声并显示越南语字幕.请先把 PineDrama 的应用语言设为越南语.没有单独越南语字幕的短剧会保留配音."

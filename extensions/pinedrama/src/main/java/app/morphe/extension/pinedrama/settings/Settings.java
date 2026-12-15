@@ -576,6 +576,12 @@ public class Settings extends BaseSettings {
      * file as one more audio track (#8). Off by default: it streams a second copy of the video.
      */
     public static final BooleanSetting ORIGINAL_SOUND_TRACK = new BooleanSetting("original_sound_track", FALSE);
+    /**
+     * Plays PineDrama's original file with its Vietnamese caption track in place of the copy with
+     * the Vietnamese dub (#8); the Vietnamese Original Audio patch. Read as each video is handed
+     * to the player, so restart to reach the ones already loaded.
+     */
+    public static final BooleanSetting VIETNAMESE_ORIGINAL_AUDIO = new BooleanSetting("vietnamese_original_audio", FALSE, true);
     public static final BooleanSetting HIDE_NO_PREFERRED_SUBTITLE = new BooleanSetting("hide_no_preferred_subtitle", FALSE);
     public static final BooleanSetting HIDE_NO_PREFERRED_DUB = new BooleanSetting("hide_no_preferred_dub", FALSE);
     /**

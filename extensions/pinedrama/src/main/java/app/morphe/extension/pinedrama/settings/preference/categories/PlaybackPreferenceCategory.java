@@ -34,7 +34,7 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
                 || SettingsStatus.fullScreenHoldEnabled || SettingsStatus.stopVideoLoopingEnabled
                 || SettingsStatus.keepPulledSoundsEnabled || SettingsStatus.cleanFullScreenEnabled
                 || SettingsStatus.landscapeEpisodesEnabled || SettingsStatus.subtitleDubPreferenceEnabled
-                || SettingsStatus.backgroundPlayEnabled
+                || SettingsStatus.vietnameseOriginalAudioEnabled || SettingsStatus.backgroundPlayEnabled
                 || SettingsStatus.showSeekbarEnabled || SettingsStatus.seekbarThumbnailEnabled || SettingsStatus.resumeVideoAfterScrollEnabled;
     }
 
@@ -111,6 +111,13 @@ public final class PlaybackPreferenceCategory extends ConditionalPreferenceCateg
                             + "sound plays the original voices from a second copy of the video. "
                             + "Uses more data, and can stutter on a slow connection.",
                     Settings.ORIGINAL_SOUND_TRACK));
+        }
+        if (SettingsStatus.vietnameseOriginalAudioEnabled) {
+            addPreference(new TogglePreference(context, "Vietnamese Original Audio",
+                    "Plays a drama's original voices with Vietnamese subtitles, when PineDrama "
+                            + "sends both. Set PineDrama's app language to Vietnamese first. A "
+                            + "drama without a separate Vietnamese subtitle keeps its dub.",
+                    Settings.VIETNAMESE_ORIGINAL_AUDIO));
         }
         // None of these is auto-advance, and under its heading they read as parts of it: each keeps
         // you on the video you're on, paused behind the comments, held or stopped at its end, or

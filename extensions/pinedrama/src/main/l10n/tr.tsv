@@ -1950,3 +1950,5 @@ Stop the bubble that asks you to share a video with friends after you like it.	B
 # context: Playback, Player: the switch that clears PineDrama's full screen viewer and clear display (PineDrama's own Clear display mode, named as each table already names it)
 Clean full screen	Temiz tam ekran
 In full screen, hides the countdown to the next video and the title over each new episode. In clear display, the bottom bar shows only after a tap on the video, and Android's status and navigation bars hide.	Tam ekranda sonraki videoya geri sayımı ve her yeni bölümün üstündeki başlığı gizler. Temiz ekranda alt çubuk yalnızca videoya dokununca görünür, Android'in durum ve gezinme çubukları da gizlenir.
+Vietnamese Original Audio	Vietnamca altyazılı orijinal ses
+Plays a drama's original voices with Vietnamese subtitles, when PineDrama sends both. Set PineDrama's app language to Vietnamese first. A drama without a separate Vietnamese subtitle keeps its dub.	PineDrama ikisini de gönderdiğinde bir dizinin orijinal seslerini Vietnamca altyazıyla oynatır. Önce PineDrama'nın uygulama dilini Vietnamca yap. Ayrı bir Vietnamca altyazısı olmayan dizi dublajıyla kalır.

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Features
+
+* `Vietnamese Original Audio` (Playback) plays a drama's original voices with Vietnamese subtitles. When PineDrama's server picks a copy with the Vietnamese dub mixed in but also sends the original file and a Vietnamese subtitle, the original file plays instead, as one stream, with the subtitle over it. A drama with Vietnamese subtitles only in its picture keeps its dub. Set PineDrama to Vietnamese first. It starts off, and it hasn't been tried on a phone yet.
+* HushPine's settings come in Vietnamese.
+
 ### Changes
 
 * **Docs:** The README's install steps drop the note about 0.5.0's PineDrama 48.0.4 now that 0.6.0 is out.

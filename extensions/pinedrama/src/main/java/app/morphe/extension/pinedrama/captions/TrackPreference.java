@@ -65,6 +65,9 @@ public final class TrackPreference {
         }
     }
 
+    /** The subtitle list while Vietnamese Original Audio picks the video's track. */
+    private static final List<String> VIETNAMESE = List.of(VietnameseOriginalAudio.LANGUAGE);
+
     private static volatile boolean captionsSwitchedOff;
     private static String subtitlesFrom;
     private static List<String> subtitles = List.of();
@@ -78,9 +81,10 @@ public final class TrackPreference {
     /** The player's subtitle is being settled: answers the id it should load. */
     public static int subtitleId(Object aweme, Object model, int stock, Object handChoice) {
         HookStatus.bound(FAMILY, "subtitle pick");
-        boolean forceOriginal = Settings.FORCE_ORIGINAL_SUBTITLE.get();
-        boolean force = Settings.FORCE_SUBTITLE.get();
-        List<String> wanted = wantedSubtitles();
+        boolean vietnamese = VietnameseOriginalAudio.showsCaption(aweme);
+        boolean forceOriginal = !vietnamese && Settings.FORCE_ORIGINAL_SUBTITLE.get();
+        boolean force = vietnamese || Settings.FORCE_SUBTITLE.get();
+        List<String> wanted = vietnamese ? VIETNAMESE : wantedSubtitles();
         if (!forceOriginal && !force && wanted.isEmpty()) return stock;
         if (chosenByHand(handChoice)) return stock;
         return chooseSubtitle(readSubtitles(model), wanted, force, forceOriginal, stock);
@@ -115,7 +119,7 @@ public final class TrackPreference {
     public static boolean staleSubtitle(Object aweme, Object shown, boolean stock) {
         HookStatus.bound(FAMILY, "stale subtitle");
         if (!stock || !(shown instanceof Integer)) return stock;
-        List<String> wanted = wantedSubtitles();
+        List<String> wanted = VietnameseOriginalAudio.showsCaption(aweme) ? VIETNAMESE : wantedSubtitles();
         if (wanted.isEmpty()) return stock;
         return !isListChoice(readSubtitles(captionModel(aweme)), wanted, (Integer) shown);
     }
@@ -124,6 +128,7 @@ public final class TrackPreference {
     public static boolean captionsOn(Object aweme, boolean stock) {
         HookStatus.bound(FAMILY, "captions on");
         if (stock || captionsSwitchedOff) return stock;
+        if (VietnameseOriginalAudio.showsCaption(aweme)) return true;
         boolean forceOriginal = Settings.FORCE_ORIGINAL_SUBTITLE.get();
         if (!forceOriginal && !Settings.FORCE_SUBTITLE.get()) return false;
         return wouldShow(readSubtitles(captionModel(aweme)), wantedSubtitles(), forceOriginal);
@@ -138,6 +143,10 @@ public final class TrackPreference {
     /** True stops the app hiding the original as a foreign subtitle, because it was asked for. */
     public static boolean originalStaysShown(Object aweme) {
         HookStatus.bound(FAMILY, "foreign original");
+        // PineDrama can mark the generated Vietnamese caption as the video's original one.
+        if (VietnameseOriginalAudio.showsCaption(aweme)) {
+            return wantsOriginal(readSubtitles(captionModel(aweme)), VIETNAMESE, false);
+        }
         boolean forceOriginal = Settings.FORCE_ORIGINAL_SUBTITLE.get();
         List<String> wanted = wantedSubtitles();
         if (!forceOriginal && wanted.isEmpty()) return false;
@@ -149,7 +158,7 @@ public final class TrackPreference {
     /** The dub language the playback decision compares every track against. Empty matches none. */
     public static String dubTarget(Object aweme, String stock) {
         HookStatus.bound(FAMILY, "dub pick");
-        if (Settings.FORCE_ORIGINAL_DUB.get()) {
+        if (originalDub()) {
             String video = Reflect.string(aweme, "getAid", "aid");
             know(video, null);
             if (!OriginalSound.carries(aweme)) {
@@ -174,7 +183,7 @@ public final class TrackPreference {
 
     /** True plays a dub even with PineDrama's dubbing switch off or the language on its skip list. */
     public static boolean dubForced(Object aweme) {
-        if (Settings.FORCE_ORIGINAL_DUB.get()) return OriginalSound.carries(aweme);
+        if (originalDub()) return OriginalSound.carries(aweme);
         if (!Settings.FORCE_DUB.get()) return false;
         List<String> wanted = wantedDubs();
         if (wanted.isEmpty()) return true;
@@ -185,7 +194,7 @@ public final class TrackPreference {
     /** The audio language the player switches to once the video's label is on screen. */
     public static String dubLanguage(Object aweme, String stock, Object handChoice) {
         HookStatus.bound(FAMILY, "dub switch");
-        boolean forceOriginal = Settings.FORCE_ORIGINAL_DUB.get();
+        boolean forceOriginal = originalDub();
         List<String> wanted = wantedDubs();
         if (!forceOriginal && wanted.isEmpty()) return stock;
         String video = Reflect.string(aweme, "getAid", "aid");
@@ -224,7 +233,7 @@ public final class TrackPreference {
         String language = ASKED.get(video);
         if (language == null) return NONE;
         boolean originalSound = OriginalSound.CODE.equals(language);
-        if (!originalSound && (Settings.FORCE_ORIGINAL_DUB.get() || wantedDubs().isEmpty())) return NONE;
+        if (!originalSound && (originalDub() || wantedDubs().isEmpty())) return NONE;
         int track = trackFor((Map<?, ?>) tracks, language, playing);
         if (track != NONE) {
             Logger.printDebug(() -> "Dub track: " + video + " plays " + playing + ", " + language
@@ -303,7 +312,7 @@ public final class TrackPreference {
     /** True keeps the "AI dubbed" label off a video the settings keep on its own audio. */
     public static boolean dubLabelOff(Object aweme, Object handChoice) {
         HookStatus.bound(FAMILY, "dub label");
-        boolean forceOriginal = Settings.FORCE_ORIGINAL_DUB.get();
+        boolean forceOriginal = originalDub();
         List<String> wanted = wantedDubs();
         if (!forceOriginal && wanted.isEmpty()) return false;
         if (chosenByHand(handChoice)) return false;
@@ -552,6 +561,11 @@ public final class TrackPreference {
         if (!(code instanceof String)) return;
         String language = CaptionLanguageFilter.primary((String) code);
         if (language != null && !found.containsKey(language)) found.put(language, (String) code);
+    }
+
+    /** Whether a video's own audio plays whatever the dub list says. */
+    private static boolean originalDub() {
+        return Settings.FORCE_ORIGINAL_DUB.get() || VietnameseOriginalAudio.on();
     }
 
     private static List<String> wantedSubtitles() {

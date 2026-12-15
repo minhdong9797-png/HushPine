@@ -504,6 +504,9 @@
     ],
     "Swipe-left controls": [
       "SWIPE_LEFT_ACTION"
+    ],
+    "Vietnamese Original Audio": [
+      "VIETNAMESE_ORIGINAL_AUDIO"
     ]
   },
   "excluded": {

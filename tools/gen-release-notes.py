@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CHANGELOG = ROOT / "CHANGELOG.md"
 OUTPUT = ROOT / "extensions/pinedrama/src/main/java/app/morphe/extension/pinedrama/settings/preference/ReleaseNotesData.java"
 NOTES = ROOT / "extensions/pinedrama/src/main/l10n/notes"
-LANGUAGES = ("az", "de", "es", "in", "it", "pt-rBR", "ru", "tr", "zh-Hans")
+LANGUAGES = ("az", "de", "es", "in", "it", "pt-rBR", "ru", "tr", "vi", "zh-Hans")
 # Class-file bytes of notes text across TEXT and every table, which keeps the compiled
 # ReleaseNotesData under 150 KB. The newest release goes in even when it alone is larger.
 BUDGET = 140_000

@@ -45,11 +45,11 @@ There are Hush patch sources for other apps too: [Hushfacebook](https://github.c
 
 The HushPine page sits at the top of PineDrama's **Settings and privacy**. Pressing and holding any tab at the top of the feed opens it too. Categories sit on cards in five groups, and each one opens as its own page with chips along the top to hop between pages. Search finds a setting by its name. Switches apply without patching again. A few finish after PineDrama restarts, and a green **Tap to apply changes** button shows up when one needs it. Switches TikTok can see carry a red ! and a line saying so, and the few that might get your account banned say that too. Changes made while patching stay in the app. **Backup and restore** on the same page saves your settings to a file.
 
-The page comes in English, German, Spanish, Italian, Indonesian, Brazilian Portuguese, Russian, Turkish, Azerbaijani and Simplified Chinese, and it follows the language PineDrama runs in. Simplified Chinese is a first pass, so corrections are welcome.
+The page comes in English, German, Spanish, Italian, Indonesian, Brazilian Portuguese, Russian, Turkish, Azerbaijani, Vietnamese and Simplified Chinese, and it follows the language PineDrama runs in. Vietnamese and Simplified Chinese are first passes, so corrections are welcome.
 
 ## Patches
 
-There are 112 patches.
+There are 113 patches.
 
 | Patch | What it does |
 |---|---|
@@ -165,6 +165,7 @@ There are 112 patches.
 | `Turn off screen transitions` | Opens and closes PineDrama's screens without the sliding animation, so moving around feels quicker. Swipes still follow your finger. Starts off. Turn it on in HushPine settings > App. |
 | `Use non-personalized search` | Shows search results that aren't tailored to your account. Starts off. Turn it on in HushPine settings > App. |
 | `Use system font` | Shows PineDrama's text in your phone's own font or in a .ttf or .otf font file you import, instead of PineDrama's, and can use your phone's emoji too. Starts off. Turn it on in HushPine settings > App, then restart PineDrama. |
+| `Vietnamese Original Audio` | With PineDrama in Vietnamese, plays a drama's original voices with Vietnamese subtitles when PineDrama's server sends both, instead of the copy with the Vietnamese dub. Starts off. Turn it on in HushPine settings > Playback. |
 
 ## Help
 
