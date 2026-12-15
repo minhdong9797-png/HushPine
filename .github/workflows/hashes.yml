@@ -1,0 +1,59 @@
+name: List missing dependency hashes
+on:
+  push:
+    branches: [tmp-dependency-hashes]
+permissions:
+  contents: read
+  packages: read
+jobs:
+  list:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    env:
+      GITHUB_ACTOR: ${{ github.actor }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 25
+      - name: Resolve everything the bundle build uses
+        continue-on-error: true
+        run: ./gradlew.bat --no-daemon --continue --write-verification-metadata sha256 :extensions:pinedrama:testDebugUnitTest --tests "*.captions.*" :patches:test --tests "*PlayerVideoReturnsTest" :patches:generatePatchesList :patches:buildAndroid
+      - name: Compare with the published checksums
+        shell: python
+        run: |
+          import subprocess, urllib.request, xml.etree.ElementTree as ET, hashlib
+          N = "{https://schema.gradle.org/dependency-verification}"
+          def load(text):
+              out = {}
+              for c in ET.fromstring(text).iter(N + "component"):
+                  for a in c.iter(N + "artifact"):
+                      hashes = set()
+                      for s in a.iter(N + "sha256"):
+                          hashes.add(s.get("value")); hashes |= {t.get("value") for t in s.iter(N + "also-trust")}
+                      out[(c.get("group"), c.get("name"), c.get("version"), a.get("name"))] = hashes
+              return out
+          f = "gradle/verification-metadata.xml"
+          old = load(subprocess.run(["git", "show", "HEAD:" + f], capture_output=True, check=True).stdout)
+          new = load(open(f, "rb").read())
+          for k in sorted(new):
+              if k in old and new[k] <= old[k]: continue
+              g, n, v, a = k; seen = []
+              for base in ("https://repo.maven.apache.org/maven2/", "https://dl.google.com/dl/android/maven2/", "https://plugins.gradle.org/m2/", "https://jitpack.io/"):
+                  url = base + g.replace(".", "/") + f"/{n}/{v}/{a}"
+                  try: data = urllib.request.urlopen(url, timeout=60).read()
+                  except Exception: continue
+                  got = hashlib.sha256(data).hexdigest(); line = "file=" + ("same" if got in new[k] else "DIFFERENT")
+                  for alg in ("sha256", "sha1"):
+                      try: pub = urllib.request.urlopen(url + "." + alg, timeout=60).read().decode().split()[0]
+                      except Exception: continue
+                      line += f" {alg}=" + ("match" if pub == hashlib.new(alg, data).hexdigest() else "MISMATCH"); break
+                  seen.append(base.split("/")[2] + " " + line)
+              print("ADDED" if k not in old else "CHANGED", "|".join(k), ",".join(new[k]), "; ".join(seen) or "not found")
